@@ -1,0 +1,136 @@
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* Animated multicolor gradient background */
+  background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #a18cd1, #fbc2eb);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* gradient animation */
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Form container */
+div:first-of-type {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  color: #333;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(255,255,255,0.5);
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+/* Button */
+button {
+  background: linear-gradient(45deg, #42a5f5, #478ed1);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #478ed1, #42a5f5);
+}
+
+/* Result container */
+#result_div {
+  margin-top: 2rem;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
+}
+
+#result_div h3 {
+  font-size: 1.3rem;
+  color: #222;
+}
+
+/* Friend type styles with emojis */
+.friend-type {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.stranger {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.friend {
+  background-color: #fff3e0;
+  color: #ef6c00;
+}
+
+.good-friend {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+.best-friend {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+/* Responsiveness */
+@media (max-width: 480px) {
+  div:first-of-type, #result_div {
+    width: 95%;
+    padding: 1rem;
+  }
+
+  input, button {
+    font-size: 0.9rem;
+  }
+}
